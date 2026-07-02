@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Festiva UAE</title>
+  <meta name="description" content="Get in touch with Festiva to start planning your festival, corporate event, or celebration in the UAE." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">FEST<span>IVA</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="contact.html" class="btn btn-primary">Get in Touch</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Contact</span>
+      <h1>Let's plan your event.</h1>
+      <p>Tell us a bit about what you have in mind and we'll get back to you within one business day.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="contact-grid">
+        <div>
+          <h2 style="margin-bottom:28px;">Get in Touch</h2>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📍</div>
+            <div>
+              <strong>Studio</strong>
+              <p style="margin:0;">Business Bay, Dubai, United Arab Emirates</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">✉️</div>
+            <div>
+              <strong>Email</strong>
+              <p style="margin:0;">hello@festiva-uae.com</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📞</div>
+            <div>
+              <strong>Phone</strong>
+              <p style="margin:0;">+971 4 000 0000</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">🕐</div>
+            <div>
+              <strong>Hours</strong>
+              <p style="margin:0;">Sunday – Thursday, 9:00 AM – 6:00 PM</p>
+            </div>
+          </div>
+
+          <div class="map-block">
+            <iframe
+              src="https://maps.google.com/maps?q=Business%20Bay%2C%20Dubai%2C%20UAE&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Festiva studio location map">
+            </iframe>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 style="margin-bottom:24px;">Send a Message</h2>
+          <form class="contact-form">
+            <div class="form-field">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" required />
+            </div>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="form-field">
+              <label for="event-type">Event Type</label>
+              <select id="event-type" name="event-type">
+                <option>Festival</option>
+                <option>Corporate Event</option>
+                <option>Wedding / Private Celebration</option>
+                <option>Brand Activation</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="message">Tell us about your event</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-dark" style="width:100%;">Send Message</button>
+            <p class="form-note" style="display:none; margin-top:14px; font-size:0.88rem; color:var(--color-muted);"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">FEST<span>IVA</span></div>
+          <p>Crafting unforgettable festivals and events across the UAE — from concept to curtain call.</p>
+          <div class="social-row">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="LinkedIn">IN</a>
+          </div>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li>Festival Production</li>
+            <li>Corporate Events</li>
+            <li>Weddings &amp; Celebrations</li>
+            <li>Brand Activations</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>Dubai, United Arab Emirates</li>
+            <li>hello@festiva-uae.com</li>
+            <li>+971 4 000 0000</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Festiva. All rights reserved.</span>
+        <span>Made with care in the UAE.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
